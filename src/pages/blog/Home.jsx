@@ -1,13 +1,21 @@
 import React from "react";
-import Navbar from "../../../public/components/Navbar";
-import Layout from "../../../public/layout/Layout";
+
+import Layout from "../../../public/components/layout/Layout";
+import Card from "./components/Card";
 
 const Home = () => {
   return (
     <>
       <Layout>
-        <h1>this is home page</h1>
-        <p>This is home page repeat</p>
+        <div className="flex flex-wrap justify-center space-x-5">
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+        </div>
       </Layout>
     </>
   );
